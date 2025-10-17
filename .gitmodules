@@ -1,0 +1,6 @@
+[submodule "ninja"]
+	path = ninja
+	url = https://github.com/moegodot/ninja-build
+[submodule "brotli"]
+	path = brotli
+	url = https://github.com/google/brotli
